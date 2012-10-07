@@ -10,4 +10,4 @@
 
 ##Testing checklist before release
 
-1. Test that the application does not crash if it is killed by with the DDMS
+1. Test that the application does not crash if it is killed with the DDMS
